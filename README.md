@@ -53,3 +53,7 @@ python predict.py "path/to/frame_00_01_0001.png"
 | [results/](results/) | Saved audit, metrics, and figures from the full run |
 
 The archived results are from the local class-organized copy. The original images are available from the dataset provider at the link above.
+
+## Version 2
+
+[v2/](v2/) tests four ideas aimed at the unseen-person gap, using the same leave-one-person-out evaluation as the original. The original study above is unchanged. The ideas are richer edge features, shift and brightness augmentation, three model types, and a five-frame vote for live use. **It has not been run on the real frames yet**, so it reports no results. Version 2 was written with help from an AI assistant. See the [version 2 README](v2/README.md).
